@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>InUsb1</RootNamespace>
+    <AssemblyName>InUsb1</AssemblyName>
+    <PackageId>InUsb1</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>IN-USB-1 Driver contributors</Authors>
+    <Description>Tiny .NET library that finds an IN-USB-1 (VEC USB Footpedal) and reads its three switches.</Description>
+    <PackageTags>foot-pedal;hid;usb;in-usb-1</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <InternalsVisibleTo Include="FootPedalDriver" />
+  </ItemGroup>
+
+</Project>
